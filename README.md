@@ -1,21 +1,22 @@
-<h1 align="center">Hiya 👋, I'm Lorenzo3421 (aka Lorfy/Lorfo the Wolf)</h1>
-<h3 align="center">I'm an Italian self-taught programmer</h3>
-
-<p align="center">&nbsp;<img
-        src="https://github-readme-stats.vercel.app/api?username=lorenzo3421&show_icons=true&theme=dark&locale=en"
-        alt="lorenzo3421" /></p>
-
-<h3 align="left">Contact me:</h3>
-<p align="left">Telegram: <strong>@lorenzo3421</strong>
-<br />Discord: <strong>Lorenzo3421@3173</strong></p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,python,bash,lua,dotnet,github,unity,linux,vim,vscode,docker,cloudflare&perline=4" />
-  </a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img alt="Lorfo (aka Lorenzo3421)" src="assets/header-light.svg" width="800">
+  </picture>
 </p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://ko-fi.com/lorenzo3421"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50"
-            width="210" alt="lorenzo3421" /></a></p><br><br>
+I'm Lorenzo, or Lorfo, a self-taught programmer from Italy. I mostly write C# and Python, and some Bash.
+
+I like taking something that is annoying to set up and making it one command. I also like planes, and I play piano when I should probably be fixing a bug.
+
+More will show up here as I clean things up and make them public. In the meantime there's [lorfo.dev](https://lorfo.dev), and a [Ko-fi](https://kofi.lorfo.dev) if you feel like supporting me.
+
+<p align="center">
+  <a href="https://lorfo.dev"><img alt="Visit the website" height="48" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/documentation/website_vector.svg"></a>
+  <a href="https://kofi.lorfo.dev"><img alt="Support me on Ko-fi" height="48" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/donate/kofi-singular_vector.svg"></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lorenzo3421/lorenzo3421/output/snake-dark.svg">
+  <img alt="Animated snake eating the squares of my GitHub contribution graph" src="https://raw.githubusercontent.com/lorenzo3421/lorenzo3421/output/snake.svg">
+</picture>
